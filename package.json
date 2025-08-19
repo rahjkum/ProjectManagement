@@ -1,5 +1,5 @@
 {
-  "name": "multi-agent-project-app",
+  "name": "multi-agent-project-tracker",
   "version": "1.0.0",
   "private": true,
   "scripts": {
@@ -8,14 +8,13 @@
     "start": "next start"
   },
   "dependencies": {
-    "mongodb": "^5.9.0",
-    "next": "14.1.5",
+    "next": "14.2.3",
     "react": "18.2.0",
-    "react-dom": "18.2.0"
+    "react-dom": "18.2.0",
+    "tailwindcss": "^3.4.1"
   },
   "devDependencies": {
     "autoprefixer": "^10.4.14",
-    "postcss": "^8.4.24",
-    "tailwindcss": "^3.5.2"
+    "postcss": "^8.4.31"
   }
 }
